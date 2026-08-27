@@ -76,7 +76,7 @@ public class App {
         System.out.println("El área del triángulo es: " + area);
 
         scanner.close();
-*/
+
 
     Public class Promedio {
             public static void main(String[] args) {
@@ -108,5 +108,45 @@ public class App {
     } else {
         System.out.println("Reprobado");
     }
+
+    // operador ternario
+    String mensaje = (edad >= 18) ? "Eres mayor de edad" : "Eres menor de edad";
+    System.out.println(mensaje);
+*/
+
+int dia = 3;
+String nombreDia;
+Scanner scanner = new Scanner(System.in);
+
+switch (dia) {
+    case 1:
+        nombreDia = "Lunes";
+        break;
+    case 2:
+        nombreDia = "Martes";
+        break;
+    case 3:
+        nombreDia = "Miércoles";
+        break;
+    case 4:
+        nombreDia = "Jueves";
+        break;
+    case 5:
+        nombreDia = "Viernes";
+        break;
+    case 6:
+        nombreDia = "Sábado";
+        break;
+    case 7:
+        nombreDia = "Domingo";
+        break;
+    default:
+        nombreDia = "Día inválido";
+        break;
+
+scanner.close();
 }
+}
+}
+
 // esto es un comentario
